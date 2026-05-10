@@ -1,0 +1,6 @@
+Traffic_Signs_Data/
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+*.docx
+*.keras
